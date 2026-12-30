@@ -1,0 +1,8 @@
+{
+  "G1": "CLOSED",
+  "primary_candidate": null,
+  "rule": "LR H >= 3 AUROC points and paired stratified bootstrap lower 95% bound > 1 point",
+  "test_access": false,
+  "status": "exploratory pilot only; does not finalize G1",
+  "scope": "three selected folds; rerun full 2x5 CV before any confirmatory decision"
+}

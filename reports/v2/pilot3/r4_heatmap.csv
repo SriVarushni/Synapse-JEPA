@@ -1,0 +1,3 @@
+probe,regime,location,missing_groups,mean_auc,sd_auc,mean_delta_clean
+LR,matched,central,2,0.8188088856207929,0.03761819546654186,-0.01878509360464072
+LR,clean-trained,central,2,0.8178412300781158,0.02644401278948374,-0.027462064467348817

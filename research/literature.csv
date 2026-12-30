@@ -1,0 +1,6 @@
+"source","year","url","access reviewed","role","limitation"
+"Yang et al., MedMNIST v2","2023","https://pmc.ncbi.nlm.nih.gov/articles/PMC9852451/","Open paper, SynapseMNIST3D section and table","Dataset origin, crop procedure, published splits","One labeled neuron and random crop split"
+"Yang, Zhang and Zhang, Restoring Missing Slices of Serial Section Electron Microscopy Using Diffusion Models","2025","https://link.springer.com/chapter/10.1007/978-981-96-1904-7_1","Publisher metadata and abstract","Candidate formal base paper, missing ssEM sections","Full text pending. Pixel reconstruction endpoint."
+"Mur-Labadia et al., V-JEPA 2.1","2026","https://arxiv.org/abs/2603.14482v3","arXiv v3 abstract","Architecture reference for dense visual features","Evidence from video benchmarks. EM transfer requires measurement."
+"Meta V-JEPA 2 and 2.1 code","2026","https://github.com/facebookresearch/vjepa2","Public repository landing page","Official implementation","Source and weights to be pinned before model execution"
+"MedMNIST upstream metadata","2026","https://github.com/MedMNIST/MedMNIST/blob/805b74237fb5bd2db376fd94e50646b6a8905d9d/medmnist/info.py","Pinned source, SynapseMNIST3D entry","Dataset URL, checksum, label mapping, partition, license","NPZ exposes cube arrays and labels"

@@ -1,0 +1,27 @@
+{
+  "completed_items": [
+    "central:1:na",
+    "central:2:1:0",
+    "central:2:1:1",
+    "central:2:1:2",
+    "central:4:na",
+    "central:6:na",
+    "edge_lead:1:na",
+    "edge_lead:2:na",
+    "edge_lead:4:na",
+    "edge_lead:6:na",
+    "edge_trail:1:na",
+    "edge_trail:2:na",
+    "edge_trail:4:na",
+    "edge_trail:6:na",
+    "interior:1:na",
+    "interior:2:na",
+    "interior:4:na",
+    "interior:6:na",
+    "scattered:1:na",
+    "scattered:2:na",
+    "scattered:4:na",
+    "scattered:6:na"
+  ],
+  "status": "complete"
+}

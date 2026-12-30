@@ -1,0 +1,21 @@
+# Initial train/validation protocol. Final held-out evaluation requires a separate lock.
+dataset:
+  record: 10519652
+  shape: [28, 28, 28]
+  expected_counts: {train: 1230, val: 177, test: 352}
+  positive_label: 1
+sampling:
+  axis: 0
+  frames: 16
+  tubelet: 2
+masks:
+  type: central
+  missing_groups: [0, 2, 4]
+  seed: 2027
+e0:
+  seed: 17
+  smoke_limit_per_split: 32
+  C: 1.0
+  class_weight: balanced
+  threshold: 0.5
+primary_metric: auroc

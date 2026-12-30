@@ -1,0 +1,37 @@
+{
+  "n": 1407,
+  "label_counts": [
+    379,
+    1028
+  ],
+  "threshold": 0.99,
+  "candidate_pairs": 0,
+  "repeats": [
+    {
+      "repeat": 1,
+      "seed": 2027,
+      "crossing_before_grouping": 0,
+      "crossing_final": 0,
+      "fold_n": [
+        281,
+        282,
+        280,
+        282,
+        282
+      ]
+    },
+    {
+      "repeat": 2,
+      "seed": 2028,
+      "crossing_before_grouping": 0,
+      "crossing_final": 0,
+      "fold_n": [
+        282,
+        281,
+        282,
+        281,
+        281
+      ]
+    }
+  ]
+}

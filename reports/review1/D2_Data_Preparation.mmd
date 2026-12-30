@@ -1,0 +1,17 @@
+flowchart TD
+    A["1,230 training images + 177 validation images"] --> B["Check labels and duplicates"]
+    B --> C["Split 1,407 images into training and scoring groups"]
+    C --> D["Sample 16 ordered slices and group them into eight pairs"]
+    D --> E["Keep a complete copy"]
+    D --> F["Hide selected pairs"]
+    E --> G["Extract complete V-JEPA 2.1 features"]
+    F --> H["Extract visible V-JEPA 2.1 features"]
+    H --> I["Leave gap empty"]
+    H --> J["Estimate missing features"]
+    H --> K["Oracle comparison"]
+    G --> K
+    G --> L["Classify each version on reserved images"]
+    I --> L
+    J --> L
+    K --> L
+    L --> M["Compare AUROC and uncertainty"]

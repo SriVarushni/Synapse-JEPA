@@ -1,0 +1,26 @@
+location,missing_groups,status,repeat,fold,regime,probe,arm,inner_auc,outer_auc,balanced_accuracy,average_precision,brier,ece_10_equal_width,C,observed_only_auc,loose_clean_ceiling,oracle_headroom_split_auc
+central,1,NA: R0 cache absent,,,,,,,,,,,,,,,
+central,2,diagnostic,1,0,matched,LR,ORACLE-fill,0.8401084010840109,0.8586007702182287,0.8044929396662388,0.9239694716225264,0.14224741193043886,0.13082248885483927,10.0,0.8459563543003851,0.008151476251604617,0.012644415917843599
+central,2,diagnostic,1,0,clean-trained,LR,ORACLE-fill,0.8377597109304428,0.8594351732991015,0.7578626444159178,0.9215501330448274,0.2040115868800777,0.26271811095665726,10.0,0.8454428754813864,0.014569961489088401,0.01399229781771505
+central,2,diagnostic,1,1,matched,LR,ORACLE-fill,0.9112917795844624,0.7874297393970362,0.7280275932549821,0.903294407186191,0.18424053519784278,0.18482635265842404,1.0,0.7758686765457332,0.031553398058252524,0.011561062851302983
+central,2,diagnostic,1,1,clean-trained,LR,ORACLE-fill,0.9273712737127371,0.8108712314767502,0.7109734287174246,0.913077544693508,0.19456491392124559,0.2268139322165626,10.0,0.792731221257026,0.0403040367910068,0.018140010219724223
+central,2,diagnostic,1,2,matched,LR,ORACLE-fill,0.8439377872039591,0.8468943089430894,0.775609756097561,0.9287188076597035,0.16338555319208678,0.16374100411996564,10.0,0.8346016260162602,0.01665040650406502,0.012292682926829168
+central,2,diagnostic,1,2,clean-trained,LR,ORACLE-fill,0.8444680098974903,0.8312845528455286,0.7089430894308943,0.9216655146419077,0.22262989734202088,0.27381591847046227,10.0,0.8153495934959349,0.027512195121951244,0.015934959349593658
+central,4,NA: R0 cache absent,,,,,,,,,,,,,,,
+central,6,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_lead,1,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_lead,2,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_lead,4,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_lead,6,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_trail,1,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_trail,2,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_trail,4,NA: R0 cache absent,,,,,,,,,,,,,,,
+edge_trail,6,NA: R0 cache absent,,,,,,,,,,,,,,,
+scattered,1,NA: R0 cache absent,,,,,,,,,,,,,,,
+scattered,2,NA: R0 cache absent,,,,,,,,,,,,,,,
+scattered,4,NA: R0 cache absent,,,,,,,,,,,,,,,
+scattered,6,NA: R0 cache absent,,,,,,,,,,,,,,,
+interior,1,NA: R0 cache absent,,,,,,,,,,,,,,,
+interior,2,NA: R0 cache absent,,,,,,,,,,,,,,,
+interior,4,NA: R0 cache absent,,,,,,,,,,,,,,,
+interior,6,NA: R0 cache absent,,,,,,,,,,,,,,,

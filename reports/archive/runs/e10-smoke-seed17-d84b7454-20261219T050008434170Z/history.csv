@@ -1,0 +1,2 @@
+epoch,train_loss,val_auroc_primary
+1,0.4024931341409683,0.4492753623188406

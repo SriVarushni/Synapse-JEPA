@@ -1,0 +1,39 @@
+{
+  "comparison": [
+    {
+      "central_missing_groups": 0,
+      "crops": 4,
+      "v1_reference": "artifacts\\cache\\depth-f3e892d2d63d7fb2cad5\\features.npz",
+      "max_abs_difference": 0.01171875,
+      "max_ulps": 0.75,
+      "mean_abs_difference": 7.397680019494146e-05,
+      "min_cosine": 0.9999998211860657,
+      "observed_slots": 32,
+      "tolerance_ulps": 3.0
+    },
+    {
+      "central_missing_groups": 2,
+      "crops": 4,
+      "v1_reference": "artifacts\\cache\\depth-d71db84efef161f9043c\\features.npz",
+      "max_abs_difference": 0.01171875,
+      "max_ulps": 0.75,
+      "mean_abs_difference": 7.454259321093559e-05,
+      "min_cosine": 0.9999999403953552,
+      "observed_slots": 24,
+      "tolerance_ulps": 3.0
+    },
+    {
+      "central_missing_groups": 4,
+      "crops": 4,
+      "v1_reference": "artifacts\\cache\\depth-f9df1caef3ee40e1a40a\\features.npz",
+      "max_abs_difference": 0.0078125,
+      "max_ulps": 0.5,
+      "mean_abs_difference": 7.309988723136485e-05,
+      "min_cosine": 0.9999999403953552,
+      "observed_slots": 16,
+      "tolerance_ulps": 3.0
+    }
+  ],
+  "hidden_voxel_max_abs_difference": 0.0,
+  "peak_allocated_bytes": 1010163712
+}

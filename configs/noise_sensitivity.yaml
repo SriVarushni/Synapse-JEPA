@@ -1,0 +1,3 @@
+campaign: configs/experiment_plan.yaml
+noise_seed: 2027
+scale_of_training_std: 0.1

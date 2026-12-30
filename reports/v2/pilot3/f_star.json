@@ -1,0 +1,19 @@
+{
+  "interface": "F3",
+  "selection": "equal mean of probe-family clean inner AUROC; attention seeds averaged within fold; ties fewer tokens, then simpler interface order F0\u2192F4",
+  "scores": {
+    "F0": 0.8445570349423301,
+    "F1": 0.8677927025647069,
+    "F2": 0.8708501891782203,
+    "F3": 0.8760484662817642,
+    "F4": 0.8460775303405208
+  },
+  "token_counts": {
+    "F0": 6144,
+    "F1": 6144,
+    "F2": 24576,
+    "F3": 128,
+    "F4": 512
+  },
+  "scope": "exploratory three-fold pilot"
+}

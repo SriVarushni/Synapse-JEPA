@@ -1,0 +1,66 @@
+{
+  "locked_runs": 24,
+  "full_validation_and_train_metric_rows_checked": 228,
+  "held_out_metric_rows_checked": 168,
+  "primary_effect_by_seed": {
+    "17": -0.007372516895351344,
+    "37": -0.08629940610280562,
+    "73": -0.005570346098709655
+  },
+  "independently_recomputed_paired_interval": [
+    -0.05098095433135366,
+    -0.014729674380503781
+  ],
+  "optional_pilots": {
+    "E8": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e8-pilot-seed17-d84b7454-20261219T045348951689Z"
+    },
+    "E9": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e9-pilot-seed17-d84b7454-20261219T045751143483Z"
+    },
+    "E10": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e10-pilot-seed17-d84b7454-20261219T050127752271Z"
+    }
+  },
+  "sensitivity_pilots": {
+    "E3/sensitivity_224px": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e3-pilot-seed17-00f8742e-20261219T050603760957Z"
+    },
+    "E6/sensitivity_224px": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e6-pilot-seed17-00f8742e-20261219T050701431543Z"
+    },
+    "E3/sensitivity_256px": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e3-pilot-seed17-9d6a39d4-20261219T045207512773Z"
+    },
+    "E6/sensitivity_256px": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e6-pilot-seed17-9d6a39d4-20261219T045327272411Z"
+    },
+    "E3/sensitivity_protocol_64": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e3-pilot-seed17-a74274af-20261219T044837640424Z"
+    },
+    "E6/sensitivity_protocol_64": {
+      "metrics_recomputed": 8,
+      "run": "artifacts\\runs\\e6-pilot-seed17-a74274af-20261219T045146219509Z"
+    },
+    "E3/sensitivity_protocol_8_frames": {
+      "metrics_recomputed": 6,
+      "run": "artifacts\\runs\\e3-pilot-seed17-ab6c8369-20261219T044706483558Z"
+    },
+    "E6/sensitivity_protocol_8_frames": {
+      "metrics_recomputed": 6,
+      "run": "artifacts\\runs\\e6-pilot-seed17-ab6c8369-20261219T044817954785Z"
+    }
+  },
+  "noise_sensitivity": {
+    "metrics_recomputed": 18,
+    "run": "artifacts\\runs\\noise-sensitivity-20261219T050745443047Z"
+  }
+}

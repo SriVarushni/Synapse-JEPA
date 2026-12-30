@@ -1,0 +1,31 @@
+dataset:
+  record: 10519652
+  shape:
+  - 64
+  - 64
+  - 64
+  expected_counts:
+    train: 1230
+    val: 177
+    test: 352
+  positive_label: 1
+  file: data/raw/synapsemnist3d_64.npz
+  md5: 43bd14ebf3af9d3dd072446fedc14d5e
+sampling:
+  axis: 0
+  frames: 16
+  tubelet: 2
+masks:
+  type: central
+  missing_groups:
+  - 0
+  - 2
+  - 4
+  seed: 2027
+e0:
+  seed: 17
+  smoke_limit_per_split: 32
+  C: 1.0
+  class_weight: balanced
+  threshold: 0.5
+primary_metric: auroc

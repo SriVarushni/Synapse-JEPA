@@ -1,0 +1,23 @@
+dataset_protocol: configs/protocol_v1.yaml
+encoder: configs/vjepa_smoke.yaml
+fold_seeds: [2027, 2028]
+folds: 5
+inner_fraction: 0.15
+bootstrap_seed: 2027
+bootstrap_replicates: 2000
+attentive:
+  seeds: [17, 37, 73, 101, 131]
+  learning_rates: [0.0003, 0.001]
+  max_epochs: 300
+  min_epochs: 60
+  patience: 40
+  warmup_epochs: 10
+  batch_size: 32
+  weight_decay: 0.01
+  gradient_clip: 1
+logistic:
+  C: [0.01, 0.1, 1, 10]
+r0_batches:
+  - [[central, 0, none], [central, 1, none], [central, 2, none], [central, 4, none], [central, 6, none]]
+  - [[edge_lead, 2, none], [edge_lead, 4, none], [edge_lead, 6, none], [edge_trail, 2, none], [edge_trail, 4, none], [scattered, 2, none], [scattered, 4, none], [interior, 2, none], [interior, 4, none]]
+  - [[central, 1, pixel], [central, 2, pixel], [central, 4, pixel], [central, 6, pixel], [edge_lead, 2, pixel], [edge_lead, 4, pixel], [central, 0, grid4], [central, 2, grid4]]

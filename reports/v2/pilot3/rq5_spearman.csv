@@ -1,0 +1,4 @@
+latent_reference,spearman_rho,n_method_cell_fold_rows,status
+skill_vs_train_mean,-0.17418541062770385,18,descriptive; dependent CV folds
+skill_vs_random_other_crop,-0.09123997699546392,18,descriptive; dependent CV folds
+skill_vs_nearest_observed,-0.008294543363223992,18,descriptive; dependent CV folds
